@@ -19,6 +19,7 @@
      -->
     <modules>
         <module>services/api-gateway</module>
+        <module>services/customer-service</module>
     </modules>
 
     <properties>
